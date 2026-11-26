@@ -1,0 +1,8 @@
+
+# Dependencies for Marvellous Platform Surveillance System
+
+# System and process monitoring
+psutil>=5.9.0
+
+# Periodic task scheduling
+schedule>=1.2.0
